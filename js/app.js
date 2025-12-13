@@ -1,9 +1,12 @@
 const ingresos = [
-  new Ingreso("Venta coche", 2000),
-  new Ingreso("Venta casa", 1500),
+  new Ingreso("Venta coche", 2500),
+  new Ingreso("Venta motocicleta", 800),
 ];
 
-const egresos = [new Egreso("Mandado", 1000), new Egreso("Luz", 1000)];
+const egresos = [
+  new Egreso("Servicios del hogar", 600),
+  new Egreso("Alquiler", 800),
+];
 
 const cargarApp = () => {
   cargarCabecero();
@@ -64,9 +67,7 @@ const cargarIngresos = () => {
 
 const crearIngresoHTML = (ingreso) => {
   let ingresoHTML = `<div class="elemento limpiarEstilos">
-      <div class="elemento_descripcion">${formatoMoneda(
-        ingreso.descripcion
-      )}</div>
+      <div class="elemento_descripcion">${ingreso.descripcion}</div>
       <div class="derecha limpiarEstilos">
           <div class="elemento_valor">+ ${formatoMoneda(ingreso.valor)}</div>
         <div class="elemento_eliminar">
